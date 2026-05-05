@@ -1,0 +1,69 @@
+.bell-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 320px;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow2);
+  border: 1px solid var(--ivory2);
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.2s;
+  margin-top: 10px;
+}
+
+.bell-dropdown.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bell-arrow {
+  position: absolute;
+  top: -6px;
+  right: 20px;
+  width: 12px;
+  height: 12px;
+  background: var(--white);
+  transform: rotate(45deg);
+  border-top: 1px solid var(--ivory2);
+  border-right: 1px solid var(--ivory2);
+  z-index: 0;
+}
+
+.bell-list {
+  max-height: 300px;
+  overflow-y: auto;
+  padding: 0.5rem 0;
+}
+
+.bell-item {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ivory2);
+  transition: background 0.2s;
+}
+
+.bell-item:hover {
+  background: var(--ivory);
+}
+
+.bell-item strong {
+  color: var(--navy);
+  font-size: 0.85rem;
+}
+
+.bell-item div {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.bell-item.more {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+}
